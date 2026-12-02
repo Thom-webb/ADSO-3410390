@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSO_3410390</title>
+    <link rel="stylesheet" href="../ADSO-3410390/src/css/master.css">
+    <style>
+
+           
+        
+body{
+    background-image: url(../ADSO-3410390/src/imgs/fondo.jpg);
+}
+        body.mainmenu.home main {
+            max-width: 420px;
+            margin: 0 auto;
+            text-align: center;
+            font-family: sans-serif;
+
+            
+        }
+
+        body.mainmenu.home main header h1 {
+            font-size: 2.6rem;
+            
+        }
+
+        body.mainmenu.home main section {
+            border-radius: 14px;
+            width: 400px;
+            margin: 0 auto;
+            padding: 20px 0;
+            perspective: 800px;
+            display: contents;
+            
+        }
+
+        body.mainmenu.home main section div#coin {
+            height: 256px;
+            width: 256px;
+            margin: 0 auto;
+            background-image: url(../ADSO-3410390/src/imgs/coins.png);
+            background-repeat: no-repeat;
+            transform-style: preserve-3d;
+        }
+
+        body.mainmenu.home main section div#coin.heads {
+            background-position: 0 0;
+            animation: animCoin 0.8s ease-in;
+        }
+
+        body.mainmenu.home main section div#coin.tails {
+            background-position: -256px 0;
+            animation: animCoin 0.8s ease-in;
+        }
+
+        .btnCoin{
+            background-color: #c4b405;
+            color: #333;
+            font-size: 1rem;
+            border: none;
+            border-radius: 10px;
+            corner-shape: squircle;
+            display: block;
+            padding: 0.8rem;
+            margin: 2rem auto;
+            opacity: .6;
+            transition: all 0.2s ease-in;
+            width: 120px;
+        }
+
+        @keyframes animCoin {
+            0%   { transform: rotateY(0deg); }
+            100% { transform: rotateY(720deg); }
+        }
+
+
+        div.btnCounter {
+            width: 300px;
+            height: 250px;
+            border-radius: 50%;
+            background: #c4b405;
+            margin: 2rem auto;
+            justify-content: center;
+            align-content: center;
+            margin: 2rem auto;
+            width: 240px;
+            transition: all 0.2s ease-in;
+
+
+        &:hover{
+            cursor: pointer;
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        }
+    </style>
+</head>
+<body class="mainmenu home">
+
+    <main>
+        <header>
+            <h1>02-methods-mathematics</h1>
+            <h3>use math methods for advanced</h3>
+        </header>
+
+        <section>
+            <h2>coin Toss</h2>
+            <div id="coin"></div>
+            
+            <button class="btnCoin">Play</button>
+        </section>
+
+
+        <div class="btnCounter">
+            <h2>negro</h2>
+        </div>
+    </main>
+
+
+
+    <script>
+    
+        // Elements
+        const coin    = document.querySelector("#coin");
+        const output = document.querySelector("output");
+        const btnCoin = document.querySelector(".btnCoin");
+        const btnCounter = document.querySelector(".btnCounter");
+
+        btnCoin.addEventListener("click", () => {
+            
+            coin.classList.remove("heads", "tails");
+            void coin.offsetWidth;
+
+           
+            const result = Math.round(Math.random());
+
+            
+            if (result === 0) {
+                coin.classList.add("heads");
+                output.textContent = "Cara";
+            } else {
+                coin.classList.add("tails");
+                output.textContent = "Sello";
+            }
+
+            output.style.fontSize = "2rem";
+
+
+
+        });
+
+      btnCounter.addEventListener("pene-negro", function () {
+        const element = this;
+        const rnd     = Math.floor(Math.random() * 10);
+        let count     = 0;
+
+    const interval = setInterval(function () {
+        element.textContent = ++count;
+        if (count >= rnd) clearInterval(interval);
+    }, 200);
+});
+    </script>
+        
+        
+       
+    </script>
+
+    <script src="src/js/home.js" defer></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
